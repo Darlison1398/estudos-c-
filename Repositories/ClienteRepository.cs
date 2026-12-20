@@ -16,12 +16,16 @@ namespace LojaVirtual.API.Repositories
 
         public async Task<List<Cliente>> GetAllClientesAsync()
         {
-            return await _context.Clientes.ToListAsync();
+            return await _context.Clientes
+                        .Include(c => c.Enderecos)
+                        .ToListAsync();
         }
 
         public async Task<Cliente?> GetClienteByIdAsync(int id)
         {
-            return await _context.Clientes.FirstOrDefaultAsync(c => c.IdCliente == id);
+            return await _context.Clientes
+                        .Include(c => c.Enderecos)
+                        .FirstOrDefaultAsync(c => c.IdCliente == id);
         }
 
         public async Task<Cliente> CreateClienteAsync(Cliente cliente)

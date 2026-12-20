@@ -15,6 +15,8 @@ builder.Services.AddDbContext<LojaVirtualContext>(options =>
 
 builder.Services.AddScoped<IClienteRepository, ClienteRepository>();
 builder.Services.AddScoped<IClienteService, ClienteService>();
+builder.Services.AddScoped<IEnderecoRepository, EnderecoRepository>();
+builder.Services.AddScoped<IEnderecoService, EnderecoService>();
 
 builder.Services.AddControllers();
 builder.Services.AddSwaggerGen();
