@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LojaVirtual.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a0fae4d1a7a8e630929b73231166128789af13fc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2e619c1a228a6333619c9509fbf65b70ad816c27")]
 [assembly: System.Reflection.AssemblyProductAttribute("LojaVirtual.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LojaVirtual.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

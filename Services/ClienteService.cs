@@ -115,14 +115,6 @@ public class ClienteService : IClienteService
         clienteExiste.Nome = clienteUpdateDto.Nome;
         clienteExiste.Email = clienteUpdateDto.Email;
         clienteExiste.Telefone = clienteUpdateDto.Telefone;
-        /*clienteExiste.Enderecos = clienteUpdateDto.Enderecos.Select(e => new Endereco
-            {
-                Rua = e.Rua,
-                Numero = e.Numero,
-                Cidade = e.Cidade,
-                Estado = e.Estado,
-                Cep = e.Cep
-            }).ToList();*/
         
         await _clienteRepository.UpdateClienteAsync(clienteExiste);
 
